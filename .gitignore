@@ -1,0 +1,74 @@
+# Python
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+venv/
+.venv/
+env/
+.env/
+
+# Secrets and local environment
+.env
+.env.*
+!.env.template
+*.secret
+*secret*
+
+# Runtime state
+runtime_data/
+*.sqlite
+*.sqlite3
+*.db
+*.db-*
+*.jsonl
+*.log
+
+# Capture/evidence/export outputs
+*.pcap
+*.pcapng
+evidence/
+exports/
+*_evidence.zip
+*evidence*.zip
+
+# Build/package outputs
+tmp/
+artifacts/
+build/
+dist/
+*.spec
+*.exe
+*.msi
+*.zip
+*.pyz
+*.pkg
+
+# Datasets
+data/
+datasets/
+training_data/
+*.csv.gz
+NF-UQ-NIDS-v2.csv
+
+# IDE/local files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Backups/generated local dumps
+*.bak
+*.bak*
+*_backup*
+project_tree.txt
+result.json
+temp_context_test.json
+ddos_context_result.json
+catboost_info/

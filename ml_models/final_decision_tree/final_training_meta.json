@@ -1,0 +1,44 @@
+{
+  "input_file": "C:\\Users\\capar\\Desktop\\ATLAS-Gen\\data\\NF-UQ-NIDS-v2.csv",
+  "allowed_classes": [
+    "Benign",
+    "DDoS",
+    "DoS",
+    "scanning",
+    "Reconnaissance",
+    "password",
+    "Bot",
+    "Brute Force"
+  ],
+  "sampling_policy": {
+    "Benign": 500000,
+    "DDoS": 500000,
+    "DoS": 500000,
+    "scanning": 500000,
+    "Reconnaissance": 500000,
+    "password": 500000,
+    "Bot": null,
+    "Brute Force": null
+  },
+  "random_state": 42,
+  "test_size": 0.2,
+  "n_features": 41,
+  "class_distribution": {
+    "Benign": 500000,
+    "DDoS": 500000,
+    "DoS": 500000,
+    "scanning": 500000,
+    "Reconnaissance": 500000,
+    "password": 500000,
+    "Bot": 143097,
+    "Brute Force": 123982
+  },
+  "train_shape": [
+    2613663,
+    41
+  ],
+  "test_shape": [
+    653416,
+    41
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "Benign": {
+    "precision": 0.9933266633316659,
+    "recall": 0.99283,
+    "f1-score": 0.9930782695673919,
+    "support": 100000.0
+  },
+  "Bot": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1-score": 1.0,
+    "support": 28620.0
+  },
+  "Brute Force": {
+    "precision": 0.9829853988174249,
+    "recall": 0.9855621874495887,
+    "f1-score": 0.9842721066516302,
+    "support": 24796.0
+  },
+  "DDoS": {
+    "precision": 0.9932822073605382,
+    "recall": 0.99213,
+    "f1-score": 0.9927057693462208,
+    "support": 100000.0
+  },
+  "DoS": {
+    "precision": 0.9940923040014394,
+    "recall": 0.99448,
+    "f1-score": 0.9942861142077295,
+    "support": 100000.0
+  },
+  "Reconnaissance": {
+    "precision": 0.9908580801968413,
+    "recall": 0.99065,
+    "f1-score": 0.9907540291730632,
+    "support": 100000.0
+  },
+  "password": {
+    "precision": 0.9971802255819534,
+    "recall": 0.99726,
+    "f1-score": 0.9972201111955522,
+    "support": 100000.0
+  },
+  "scanning": {
+    "precision": 0.9927754184361729,
+    "recall": 0.99352,
+    "f1-score": 0.993147569661377,
+    "support": 100000.0
+  },
+  "accuracy": 0.9934635821589921,
+  "macro avg": {
+    "precision": 0.9930625372157544,
+    "recall": 0.9933040234311985,
+    "f1-score": 0.9931829962253707,
+    "support": 653416.0
+  },
+  "weighted avg": {
+    "precision": 0.9934644940435158,
+    "recall": 0.9934635821589921,
+    "f1-score": 0.9934638843733046,
+    "support": 653416.0
+  }
+}

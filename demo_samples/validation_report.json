@@ -1,0 +1,71 @@
+{
+  "total": 8,
+  "matched": 8,
+  "failed": 0,
+  "results": [
+    {
+      "sample_id": "benign_01",
+      "expected_class": "Benign",
+      "predicted_class": "Benign",
+      "match": true,
+      "http_status": 200,
+      "processing_time_ms": 0.0
+    },
+    {
+      "sample_id": "ddos_01",
+      "expected_class": "DDoS",
+      "predicted_class": "DDoS",
+      "match": true,
+      "http_status": 200,
+      "processing_time_ms": 37.145137786865234
+    },
+    {
+      "sample_id": "dos_01",
+      "expected_class": "DoS",
+      "predicted_class": "DoS",
+      "match": true,
+      "http_status": 200,
+      "processing_time_ms": 51.03158950805664
+    },
+    {
+      "sample_id": "reconnaissance_01",
+      "expected_class": "Reconnaissance",
+      "predicted_class": "Reconnaissance",
+      "match": true,
+      "http_status": 200,
+      "processing_time_ms": 75.41561126708984
+    },
+    {
+      "sample_id": "scanning_01",
+      "expected_class": "scanning",
+      "predicted_class": "scanning",
+      "match": true,
+      "http_status": 200,
+      "processing_time_ms": 405.65037727355957
+    },
+    {
+      "sample_id": "password_01",
+      "expected_class": "password",
+      "predicted_class": "password",
+      "match": true,
+      "http_status": 200,
+      "processing_time_ms": 34.98125076293945
+    },
+    {
+      "sample_id": "bruteforce_01",
+      "expected_class": "Brute Force",
+      "predicted_class": "Brute Force",
+      "match": true,
+      "http_status": 200,
+      "processing_time_ms": 33.388614654541016
+    },
+    {
+      "sample_id": "bot_01",
+      "expected_class": "Bot",
+      "predicted_class": "Bot",
+      "match": true,
+      "http_status": 200,
+      "processing_time_ms": 2.1424293518066406
+    }
+  ]
+}

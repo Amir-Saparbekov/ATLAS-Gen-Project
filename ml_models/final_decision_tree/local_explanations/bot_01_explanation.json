@@ -1,0 +1,84 @@
+{
+  "sample_id": "bot_01",
+  "expected_class": "Bot",
+  "predicted_class": "Bot",
+  "prediction_probability": 1.0,
+  "leaf_id": 27834,
+  "used_features_in_path": [
+    "MAX_IP_PKT_LEN",
+    "SHORTEST_FLOW_PKT",
+    "TCP_WIN_MAX_IN",
+    "DST_TO_SRC_SECOND_BYTES",
+    "L7_PROTO",
+    "TCP_FLAGS",
+    "MAX_TTL"
+  ],
+  "decision_rules": [
+    {
+      "node_id": 0,
+      "feature": "MAX_IP_PKT_LEN",
+      "sample_value": 366.0,
+      "threshold": 28.5,
+      "operator_taken": ">",
+      "direction": "right"
+    },
+    {
+      "node_id": 1094,
+      "feature": "SHORTEST_FLOW_PKT",
+      "sample_value": 40.0,
+      "threshold": 139.5,
+      "operator_taken": "<=",
+      "direction": "left"
+    },
+    {
+      "node_id": 1095,
+      "feature": "TCP_WIN_MAX_IN",
+      "sample_value": 8192.0,
+      "threshold": 29197.0,
+      "operator_taken": "<=",
+      "direction": "left"
+    },
+    {
+      "node_id": 1096,
+      "feature": "DST_TO_SRC_SECOND_BYTES",
+      "sample_value": 341.0,
+      "threshold": 50.5,
+      "operator_taken": ">",
+      "direction": "right"
+    },
+    {
+      "node_id": 21992,
+      "feature": "L7_PROTO",
+      "sample_value": 131.7,
+      "threshold": 91.8499984741211,
+      "operator_taken": ">",
+      "direction": "right"
+    },
+    {
+      "node_id": 27752,
+      "feature": "TCP_FLAGS",
+      "sample_value": 219.0,
+      "threshold": 121.5,
+      "operator_taken": ">",
+      "direction": "right"
+    },
+    {
+      "node_id": 27830,
+      "feature": "MAX_TTL",
+      "sample_value": 128.0,
+      "threshold": 117.0,
+      "operator_taken": ">",
+      "direction": "right"
+    }
+  ],
+  "class_probabilities": {
+    "Benign": 0.0,
+    "Bot": 1.0,
+    "Brute Force": 0.0,
+    "DDoS": 0.0,
+    "DoS": 0.0,
+    "Reconnaissance": 0.0,
+    "password": 0.0,
+    "scanning": 0.0
+  }
+}

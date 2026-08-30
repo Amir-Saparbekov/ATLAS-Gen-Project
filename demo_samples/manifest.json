@@ -1,0 +1,50 @@
+[
+  {
+    "sample_id": "benign_01",
+    "filename": "benign_01.json",
+    "expected_class": "Benign",
+    "description": "Baseline benign flow sample"
+  },
+  {
+    "sample_id": "ddos_01",
+    "filename": "ddos_01.json",
+    "expected_class": "DDoS",
+    "description": "Demo sample for DDoS behavior"
+  },
+  {
+    "sample_id": "dos_01",
+    "filename": "dos_01.json",
+    "expected_class": "DoS",
+    "description": "Demo sample for DoS behavior"
+  },
+  {
+    "sample_id": "reconnaissance_01",
+    "filename": "reconnaissance_01.json",
+    "expected_class": "Reconnaissance",
+    "description": "Demo sample for reconnaissance behavior"
+  },
+  {
+    "sample_id": "scanning_01",
+    "filename": "scanning_01.json",
+    "expected_class": "scanning",
+    "description": "Demo sample for scanning behavior"
+  },
+  {
+    "sample_id": "password_01",
+    "filename": "password_01.json",
+    "expected_class": "password",
+    "description": "Demo sample for password attack behavior"
+  },
+  {
+    "sample_id": "bruteforce_01",
+    "filename": "bruteforce_01.json",
+    "expected_class": "Brute Force",
+    "description": "Demo sample for brute force behavior"
+  },
+  {
+    "sample_id": "bot_01",
+    "filename": "bot_01.json",
+    "expected_class": "Bot",
+    "description": "Demo sample for bot-like traffic behavior"
+  }
+]

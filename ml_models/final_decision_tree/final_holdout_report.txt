@@ -1,0 +1,14 @@
+                precision    recall  f1-score   support
+
+        Benign       0.99      0.99      0.99    100000
+           Bot       1.00      1.00      1.00     28620
+   Brute Force       0.98      0.99      0.98     24796
+          DDoS       0.99      0.99      0.99    100000
+           DoS       0.99      0.99      0.99    100000
+Reconnaissance       0.99      0.99      0.99    100000
+      password       1.00      1.00      1.00    100000
+      scanning       0.99      0.99      0.99    100000
+
+      accuracy                           0.99    653416
+     macro avg       0.99      0.99      0.99    653416
+  weighted avg       0.99      0.99      0.99    653416

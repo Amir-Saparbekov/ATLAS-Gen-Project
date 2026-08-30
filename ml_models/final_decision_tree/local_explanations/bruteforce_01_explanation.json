@@ -1,0 +1,101 @@
+{
+  "sample_id": "bruteforce_01",
+  "expected_class": "Brute Force",
+  "predicted_class": "Brute Force",
+  "prediction_probability": 1.0,
+  "leaf_id": 22068,
+  "used_features_in_path": [
+    "MAX_IP_PKT_LEN",
+    "SHORTEST_FLOW_PKT",
+    "TCP_WIN_MAX_IN",
+    "DST_TO_SRC_SECOND_BYTES",
+    "L7_PROTO",
+    "DST_TO_SRC_AVG_THROUGHPUT",
+    "L4_DST_PORT",
+    "IN_BYTES"
+  ],
+  "decision_rules": [
+    {
+      "node_id": 0,
+      "feature": "MAX_IP_PKT_LEN",
+      "sample_value": 60.0,
+      "threshold": 28.5,
+      "operator_taken": ">",
+      "direction": "right"
+    },
+    {
+      "node_id": 1094,
+      "feature": "SHORTEST_FLOW_PKT",
+      "sample_value": 40.0,
+      "threshold": 139.5,
+      "operator_taken": "<=",
+      "direction": "left"
+    },
+    {
+      "node_id": 1095,
+      "feature": "TCP_WIN_MAX_IN",
+      "sample_value": 26883.0,
+      "threshold": 29197.0,
+      "operator_taken": "<=",
+      "direction": "left"
+    },
+    {
+      "node_id": 1096,
+      "feature": "DST_TO_SRC_SECOND_BYTES",
+      "sample_value": 520.0,
+      "threshold": 50.5,
+      "operator_taken": ">",
+      "direction": "right"
+    },
+    {
+      "node_id": 21992,
+      "feature": "L7_PROTO",
+      "sample_value": 1.0,
+      "threshold": 91.8499984741211,
+      "operator_taken": "<=",
+      "direction": "left"
+    },
+    {
+      "node_id": 21993,
+      "feature": "DST_TO_SRC_AVG_THROUGHPUT",
+      "sample_value": 16000.0,
+      "threshold": 572000.0,
+      "operator_taken": "<=",
+      "direction": "left"
+    },
+    {
+      "node_id": 21994,
+      "feature": "L4_DST_PORT",
+      "sample_value": 21.0,
+      "threshold": 22.0,
+      "operator_taken": "<=",
+      "direction": "left"
+    },
+    {
+      "node_id": 21995,
+      "feature": "IN_BYTES",
+      "sample_value": 780.0,
+      "threshold": 774.0,
+      "operator_taken": ">",
+      "direction": "right"
+    },
+    {
+      "node_id": 22067,
+      "feature": "SHORTEST_FLOW_PKT",
+      "sample_value": 40.0,
+      "threshold": 46.0,
+      "operator_taken": "<=",
+      "direction": "left"
+    }
+  ],
+  "class_probabilities": {
+    "Benign": 0.0,
+    "Bot": 0.0,
+    "Brute Force": 1.0,
+    "DDoS": 0.0,
+    "DoS": 0.0,
+    "Reconnaissance": 0.0,
+    "password": 0.0,
+    "scanning": 0.0
+  }
+}

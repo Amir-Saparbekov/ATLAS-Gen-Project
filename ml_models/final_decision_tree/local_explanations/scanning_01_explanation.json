@@ -1,0 +1,191 @@
+{
+  "sample_id": "scanning_01",
+  "expected_class": "scanning",
+  "predicted_class": "scanning",
+  "prediction_probability": 1.0,
+  "leaf_id": 4497,
+  "used_features_in_path": [
+    "MAX_IP_PKT_LEN",
+    "SHORTEST_FLOW_PKT",
+    "TCP_WIN_MAX_IN",
+    "DST_TO_SRC_SECOND_BYTES",
+    "NUM_PKTS_UP_TO_128_BYTES",
+    "SERVER_TCP_FLAGS",
+    "L7_PROTO",
+    "L4_DST_PORT",
+    "L4_SRC_PORT",
+    "SRC_TO_DST_AVG_THROUGHPUT"
+  ],
+  "decision_rules": [
+    {
+      "node_id": 0,
+      "feature": "MAX_IP_PKT_LEN",
+      "sample_value": 44.0,
+      "threshold": 28.5,
+      "operator_taken": ">",
+      "direction": "right"
+    },
+    {
+      "node_id": 1094,
+      "feature": "SHORTEST_FLOW_PKT",
+      "sample_value": 44.0,
+      "threshold": 139.5,
+      "operator_taken": "<=",
+      "direction": "left"
+    },
+    {
+      "node_id": 1095,
+      "feature": "TCP_WIN_MAX_IN",
+      "sample_value": 1024.0,
+      "threshold": 29197.0,
+      "operator_taken": "<=",
+      "direction": "left"
+    },
+    {
+      "node_id": 1096,
+      "feature": "DST_TO_SRC_SECOND_BYTES",
+      "sample_value": 0.0,
+      "threshold": 50.5,
+      "operator_taken": "<=",
+      "direction": "left"
+    },
+    {
+      "node_id": 1097,
+      "feature": "TCP_WIN_MAX_IN",
+      "sample_value": 1024.0,
+      "threshold": 4090.5,
+      "operator_taken": "<=",
+      "direction": "left"
+    },
+    {
+      "node_id": 1098,
+      "feature": "NUM_PKTS_UP_TO_128_BYTES",
+      "sample_value": 1.0,
+      "threshold": 1.5,
+      "operator_taken": "<=",
+      "direction": "left"
+    },
+    {
+      "node_id": 1099,
+      "feature": "SERVER_TCP_FLAGS",
+      "sample_value": 0.0,
+      "threshold": 19.0,
+      "operator_taken": "<=",
+      "direction": "left"
+    },
+    {
+      "node_id": 1100,
+      "feature": "L7_PROTO",
+      "sample_value": 91.0,
+      "threshold": 0.5,
+      "operator_taken": ">",
+      "direction": "right"
+    },
+    {
+      "node_id": 3724,
+      "feature": "TCP_WIN_MAX_IN",
+      "sample_value": 1024.0,
+      "threshold": 1011.5,
+      "operator_taken": ">",
+      "direction": "right"
+    },
+    {
+      "node_id": 4374,
+      "feature": "L7_PROTO",
+      "sample_value": 91.0,
+      "threshold": 159.5,
+      "operator_taken": "<=",
+      "direction": "left"
+    },
+    {
+      "node_id": 4375,
+      "feature": "L4_DST_PORT",
+      "sample_value": 443.0,
+      "threshold": 1173.5,
+      "operator_taken": "<=",
+      "direction": "left"
+    },
+    {
+      "node_id": 4376,
+      "feature": "L4_SRC_PORT",
+      "sample_value": 35308.0,
+      "threshold": 32505.5,
+      "operator_taken": ">",
+      "direction": "right"
+    },
+    {
+      "node_id": 4378,
+      "feature": "L7_PROTO",
+      "sample_value": 91.0,
+      "threshold": 92.0890007019043,
+      "operator_taken": "<=",
+      "direction": "left"
+    },
+    {
+      "node_id": 4379,
+      "feature": "TCP_WIN_MAX_IN",
+      "sample_value": 1024.0,
+      "threshold": 1178.0,
+      "operator_taken": "<=",
+      "direction": "left"
+    },
+    {
+      "node_id": 4380,
+      "feature": "L4_DST_PORT",
+      "sample_value": 443.0,
+      "threshold": 482.5,
+      "operator_taken": "<=",
+      "direction": "left"
+    },
+    {
+      "node_id": 4381,
+      "feature": "L7_PROTO",
+      "sample_value": 91.0,
+      "threshold": 91.0890007019043,
+      "operator_taken": "<=",
+      "direction": "left"
+    },
+    {
+      "node_id": 4382,
+      "feature": "L4_DST_PORT",
+      "sample_value": 443.0,
+      "threshold": 33.5,
+      "operator_taken": ">",
+      "direction": "right"
+    },
+    {
+      "node_id": 4422,
+      "feature": "L7_PROTO",
+      "sample_value": 91.0,
+      "threshold": 33.0,
+      "operator_taken": ">",
+      "direction": "right"
+    },
+    {
+      "node_id": 4494,
+      "feature": "SRC_TO_DST_AVG_THROUGHPUT",
+      "sample_value": 352000.0,
+      "threshold": 336000.0,
+      "operator_taken": ">",
+      "direction": "right"
+    },
+    {
+      "node_id": 4496,
+      "feature": "L4_SRC_PORT",
+      "sample_value": 35308.0,
+      "threshold": 42939.5,
+      "operator_taken": "<=",
+      "direction": "left"
+    }
+  ],
+  "class_probabilities": {
+    "Benign": 0.0,
+    "Bot": 0.0,
+    "Brute Force": 0.0,
+    "DDoS": 0.0,
+    "DoS": 0.0,
+    "Reconnaissance": 0.0,
+    "password": 0.0,
+    "scanning": 1.0
+  }
+}

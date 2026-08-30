@@ -1,0 +1,17 @@
+# Deployment requirements for ATLAS-Gen Windows package
+# Includes requirements.txt dependencies plus Streamlit frontend runtime.
+
+fastapi
+uvicorn
+neo4j
+pandas
+scikit-learn
+joblib
+requests
+pydantic
+python-dotenv
+numpy
+httpx
+
+python-multipart
+streamlit

@@ -1,0 +1,233 @@
+{
+  "sample_id": "benign_01",
+  "expected_class": "Benign",
+  "predicted_class": "Benign",
+  "prediction_probability": 1.0,
+  "leaf_id": 8372,
+  "used_features_in_path": [
+    "MAX_IP_PKT_LEN",
+    "SHORTEST_FLOW_PKT",
+    "TCP_WIN_MAX_IN",
+    "DST_TO_SRC_SECOND_BYTES",
+    "NUM_PKTS_UP_TO_128_BYTES",
+    "L7_PROTO",
+    "L4_SRC_PORT",
+    "TCP_WIN_MAX_OUT",
+    "NUM_PKTS_128_TO_256_BYTES",
+    "FLOW_DURATION_MILLISECONDS",
+    "L4_DST_PORT",
+    "DNS_QUERY_TYPE"
+  ],
+  "decision_rules": [
+    {
+      "node_id": 0,
+      "feature": "MAX_IP_PKT_LEN",
+      "sample_value": 44.0,
+      "threshold": 28.5,
+      "operator_taken": ">",
+      "direction": "right"
+    },
+    {
+      "node_id": 1094,
+      "feature": "SHORTEST_FLOW_PKT",
+      "sample_value": 40.0,
+      "threshold": 139.5,
+      "operator_taken": "<=",
+      "direction": "left"
+    },
+    {
+      "node_id": 1095,
+      "feature": "TCP_WIN_MAX_IN",
+      "sample_value": 1024.0,
+      "threshold": 29197.0,
+      "operator_taken": "<=",
+      "direction": "left"
+    },
+    {
+      "node_id": 1096,
+      "feature": "DST_TO_SRC_SECOND_BYTES",
+      "sample_value": 40.0,
+      "threshold": 50.5,
+      "operator_taken": "<=",
+      "direction": "left"
+    },
+    {
+      "node_id": 1097,
+      "feature": "TCP_WIN_MAX_IN",
+      "sample_value": 1024.0,
+      "threshold": 4090.5,
+      "operator_taken": "<=",
+      "direction": "left"
+    },
+    {
+      "node_id": 1098,
+      "feature": "NUM_PKTS_UP_TO_128_BYTES",
+      "sample_value": 2.0,
+      "threshold": 1.5,
+      "operator_taken": ">",
+      "direction": "right"
+    },
+    {
+      "node_id": 5350,
+      "feature": "L7_PROTO",
+      "sample_value": 0.0,
+      "threshold": 7.059499979019165,
+      "operator_taken": "<=",
+      "direction": "left"
+    },
+    {
+      "node_id": 5351,
+      "feature": "L4_SRC_PORT",
+      "sample_value": 56847.0,
+      "threshold": 32766.0,
+      "operator_taken": ">",
+      "direction": "right"
+    },
+    {
+      "node_id": 5749,
+      "feature": "TCP_WIN_MAX_OUT",
+      "sample_value": 0.0,
+      "threshold": 46720.0,
+      "operator_taken": "<=",
+      "direction": "left"
+    },
+    {
+      "node_id": 5750,
+      "feature": "NUM_PKTS_128_TO_256_BYTES",
+      "sample_value": 0.0,
+      "threshold": 0.5,
+      "operator_taken": "<=",
+      "direction": "left"
+    },
+    {
+      "node_id": 5751,
+      "feature": "FLOW_DURATION_MILLISECONDS",
+      "sample_value": 0.0,
+      "threshold": 2094765.5,
+      "operator_taken": "<=",
+      "direction": "left"
+    },
+    {
+      "node_id": 5752,
+      "feature": "L4_DST_PORT",
+      "sample_value": 5907.0,
+      "threshold": 10025.5,
+      "operator_taken": "<=",
+      "direction": "left"
+    },
+    {
+      "node_id": 5753,
+      "feature": "DNS_QUERY_TYPE",
+      "sample_value": 0.0,
+      "threshold": 0.5,
+      "operator_taken": "<=",
+      "direction": "left"
+    },
+    {
+      "node_id": 5754,
+      "feature": "L7_PROTO",
+      "sample_value": 0.0,
+      "threshold": 1.5,
+      "operator_taken": "<=",
+      "direction": "left"
+    },
+    {
+      "node_id": 5755,
+      "feature": "NUM_PKTS_UP_TO_128_BYTES",
+      "sample_value": 2.0,
+      "threshold": 2.5,
+      "operator_taken": "<=",
+      "direction": "left"
+    },
+    {
+      "node_id": 5756,
+      "feature": "L4_DST_PORT",
+      "sample_value": 5907.0,
+      "threshold": 2196.5,
+      "operator_taken": ">",
+      "direction": "right"
+    },
+    {
+      "node_id": 7266,
+      "feature": "L4_SRC_PORT",
+      "sample_value": 56847.0,
+      "threshold": 65229.5,
+      "operator_taken": "<=",
+      "direction": "left"
+    },
+    {
+      "node_id": 7267,
+      "feature": "L4_SRC_PORT",
+      "sample_value": 56847.0,
+      "threshold": 60930.5,
+      "operator_taken": "<=",
+      "direction": "left"
+    },
+    {
+      "node_id": 7268,
+      "feature": "L4_SRC_PORT",
+      "sample_value": 56847.0,
+      "threshold": 46176.5,
+      "operator_taken": ">",
+      "direction": "right"
+    },
+    {
+      "node_id": 7888,
+      "feature": "L4_SRC_PORT",
+      "sample_value": 56847.0,
+      "threshold": 47441.0,
+      "operator_taken": ">",
+      "direction": "right"
+    },
+    {
+      "node_id": 7926,
+      "feature": "L4_SRC_PORT",
+      "sample_value": 56847.0,
+      "threshold": 47955.0,
+      "operator_taken": ">",
+      "direction": "right"
+    },
+    {
+      "node_id": 7946,
+      "feature": "L4_SRC_PORT",
+      "sample_value": 56847.0,
+      "threshold": 55947.0,
+      "operator_taken": ">",
+      "direction": "right"
+    },
+    {
+      "node_id": 8320,
+      "feature": "L4_SRC_PORT",
+      "sample_value": 56847.0,
+      "threshold": 57197.5,
+      "operator_taken": "<=",
+      "direction": "left"
+    },
+    {
+      "node_id": 8321,
+      "feature": "L4_SRC_PORT",
+      "sample_value": 56847.0,
+      "threshold": 56927.0,
+      "operator_taken": "<=",
+      "direction": "left"
+    },
+    {
+      "node_id": 8322,
+      "feature": "L4_SRC_PORT",
+      "sample_value": 56847.0,
+      "threshold": 56745.0,
+      "operator_taken": ">",
+      "direction": "right"
+    }
+  ],
+  "class_probabilities": {
+    "Benign": 1.0,
+    "Bot": 0.0,
+    "Brute Force": 0.0,
+    "DDoS": 0.0,
+    "DoS": 0.0,
+    "Reconnaissance": 0.0,
+    "password": 0.0,
+    "scanning": 0.0
+  }
+}

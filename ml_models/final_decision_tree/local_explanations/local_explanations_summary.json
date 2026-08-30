@@ -1,0 +1,191 @@
+{
+  "num_samples": 8,
+  "most_common_features": [
+    {
+      "feature": "MAX_IP_PKT_LEN",
+      "frequency_across_samples": 8
+    },
+    {
+      "feature": "SHORTEST_FLOW_PKT",
+      "frequency_across_samples": 7
+    },
+    {
+      "feature": "TCP_WIN_MAX_IN",
+      "frequency_across_samples": 6
+    },
+    {
+      "feature": "DST_TO_SRC_SECOND_BYTES",
+      "frequency_across_samples": 6
+    },
+    {
+      "feature": "L7_PROTO",
+      "frequency_across_samples": 6
+    },
+    {
+      "feature": "L4_DST_PORT",
+      "frequency_across_samples": 6
+    },
+    {
+      "feature": "NUM_PKTS_UP_TO_128_BYTES",
+      "frequency_across_samples": 4
+    },
+    {
+      "feature": "L4_SRC_PORT",
+      "frequency_across_samples": 4
+    },
+    {
+      "feature": "IN_BYTES",
+      "frequency_across_samples": 4
+    },
+    {
+      "feature": "TCP_FLAGS",
+      "frequency_across_samples": 3
+    },
+    {
+      "feature": "SRC_TO_DST_AVG_THROUGHPUT",
+      "frequency_across_samples": 3
+    },
+    {
+      "feature": "TCP_WIN_MAX_OUT",
+      "frequency_across_samples": 2
+    },
+    {
+      "feature": "NUM_PKTS_128_TO_256_BYTES",
+      "frequency_across_samples": 2
+    },
+    {
+      "feature": "FLOW_DURATION_MILLISECONDS",
+      "frequency_across_samples": 2
+    },
+    {
+      "feature": "DURATION_IN",
+      "frequency_across_samples": 2
+    },
+    {
+      "feature": "LONGEST_FLOW_PKT",
+      "frequency_across_samples": 2
+    },
+    {
+      "feature": "OUT_BYTES",
+      "frequency_across_samples": 2
+    },
+    {
+      "feature": "SRC_TO_DST_SECOND_BYTES",
+      "frequency_across_samples": 2
+    },
+    {
+      "feature": "CLIENT_TCP_FLAGS",
+      "frequency_across_samples": 2
+    },
+    {
+      "feature": "DNS_QUERY_TYPE",
+      "frequency_across_samples": 1
+    },
+    {
+      "feature": "MAX_TTL",
+      "frequency_across_samples": 1
+    },
+    {
+      "feature": "DST_TO_SRC_AVG_THROUGHPUT",
+      "frequency_across_samples": 1
+    },
+    {
+      "feature": "RETRANSMITTED_OUT_BYTES",
+      "frequency_across_samples": 1
+    },
+    {
+      "feature": "DURATION_OUT",
+      "frequency_across_samples": 1
+    },
+    {
+      "feature": "IN_PKTS",
+      "frequency_across_samples": 1
+    },
+    {
+      "feature": "SERVER_TCP_FLAGS",
+      "frequency_across_samples": 1
+    }
+  ],
+  "samples": [
+    {
+      "sample_id": "benign_01",
+      "expected_class": "Benign",
+      "predicted_class": "Benign",
+      "leaf_id": 8372,
+      "prediction_probability": 1.0,
+      "rule_count": 25,
+      "used_feature_count": 12,
+      "used_features": "MAX_IP_PKT_LEN, SHORTEST_FLOW_PKT, TCP_WIN_MAX_IN, DST_TO_SRC_SECOND_BYTES, NUM_PKTS_UP_TO_128_BYTES, L7_PROTO, L4_SRC_PORT, TCP_WIN_MAX_OUT, NUM_PKTS_128_TO_256_BYTES, FLOW_DURATION_MILLISECONDS, L4_DST_PORT, DNS_QUERY_TYPE"
+    },
+    {
+      "sample_id": "bot_01",
+      "expected_class": "Bot",
+      "predicted_class": "Bot",
+      "leaf_id": 27834,
+      "prediction_probability": 1.0,
+      "rule_count": 7,
+      "used_feature_count": 7,
+      "used_features": "MAX_IP_PKT_LEN, SHORTEST_FLOW_PKT, TCP_WIN_MAX_IN, DST_TO_SRC_SECOND_BYTES, L7_PROTO, TCP_FLAGS, MAX_TTL"
+    },
+    {
+      "sample_id": "bruteforce_01",
+      "expected_class": "Brute Force",
+      "predicted_class": "Brute Force",
+      "leaf_id": 22068,
+      "prediction_probability": 1.0,
+      "rule_count": 9,
+      "used_feature_count": 8,
+      "used_features": "MAX_IP_PKT_LEN, SHORTEST_FLOW_PKT, TCP_WIN_MAX_IN, DST_TO_SRC_SECOND_BYTES, L7_PROTO, DST_TO_SRC_AVG_THROUGHPUT, L4_DST_PORT, IN_BYTES"
+    },
+    {
+      "sample_id": "ddos_01",
+      "expected_class": "DDoS",
+      "predicted_class": "DDoS",
+      "leaf_id": 171,
+      "prediction_probability": 1.0,
+      "rule_count": 8,
+      "used_feature_count": 7,
+      "used_features": "MAX_IP_PKT_LEN, L7_PROTO, NUM_PKTS_UP_TO_128_BYTES, IN_BYTES, L4_DST_PORT, DURATION_IN, SRC_TO_DST_AVG_THROUGHPUT"
+    },
+    {
+      "sample_id": "dos_01",
+      "expected_class": "DoS",
+      "predicted_class": "DoS",
+      "leaf_id": 42082,
+      "prediction_probability": 1.0,
+      "rule_count": 8,
+      "used_feature_count": 6,
+      "used_features": "MAX_IP_PKT_LEN, SHORTEST_FLOW_PKT, L4_SRC_PORT, DURATION_IN, IN_BYTES, FLOW_DURATION_MILLISECONDS"
+    },
+    {
+      "sample_id": "password_01",
+      "expected_class": "password",
+      "predicted_class": "password",
+      "leaf_id": 29487,
+      "prediction_probability": 1.0,
+      "rule_count": 25,
+      "used_feature_count": 15,
+      "used_features": "MAX_IP_PKT_LEN, SHORTEST_FLOW_PKT, TCP_WIN_MAX_IN, L4_DST_PORT, TCP_FLAGS, DST_TO_SRC_SECOND_BYTES, TCP_WIN_MAX_OUT, NUM_PKTS_128_TO_256_BYTES, LONGEST_FLOW_PKT, L7_PROTO, OUT_BYTES, SRC_TO_DST_SECOND_BYTES, NUM_PKTS_UP_TO_128_BYTES, CLIENT_TCP_FLAGS, RETRANSMITTED_OUT_BYTES"
+    },
+    {
+      "sample_id": "reconnaissance_01",
+      "expected_class": "Reconnaissance",
+      "predicted_class": "Reconnaissance",
+      "leaf_id": 29771,
+      "prediction_probability": 1.0,
+      "rule_count": 16,
+      "used_feature_count": 15,
+      "used_features": "MAX_IP_PKT_LEN, SHORTEST_FLOW_PKT, TCP_WIN_MAX_IN, L4_DST_PORT, TCP_FLAGS, CLIENT_TCP_FLAGS, DST_TO_SRC_SECOND_BYTES, OUT_BYTES, IN_BYTES, DURATION_OUT, LONGEST_FLOW_PKT, SRC_TO_DST_AVG_THROUGHPUT, SRC_TO_DST_SECOND_BYTES, L4_SRC_PORT, IN_PKTS"
+    },
+    {
+      "sample_id": "scanning_01",
+      "expected_class": "scanning",
+      "predicted_class": "scanning",
+      "leaf_id": 4497,
+      "prediction_probability": 1.0,
+      "rule_count": 20,
+      "used_feature_count": 10,
+      "used_features": "MAX_IP_PKT_LEN, SHORTEST_FLOW_PKT, TCP_WIN_MAX_IN, DST_TO_SRC_SECOND_BYTES, NUM_PKTS_UP_TO_128_BYTES, SERVER_TCP_FLAGS, L7_PROTO, L4_DST_PORT, L4_SRC_PORT, SRC_TO_DST_AVG_THROUGHPUT"
+    }
+  ]
+}

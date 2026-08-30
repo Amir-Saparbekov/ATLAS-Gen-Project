@@ -1,0 +1,92 @@
+{
+  "sample_id": "ddos_01",
+  "expected_class": "DDoS",
+  "predicted_class": "DDoS",
+  "prediction_probability": 1.0,
+  "leaf_id": 171,
+  "used_features_in_path": [
+    "MAX_IP_PKT_LEN",
+    "L7_PROTO",
+    "NUM_PKTS_UP_TO_128_BYTES",
+    "IN_BYTES",
+    "L4_DST_PORT",
+    "DURATION_IN",
+    "SRC_TO_DST_AVG_THROUGHPUT"
+  ],
+  "decision_rules": [
+    {
+      "node_id": 0,
+      "feature": "MAX_IP_PKT_LEN",
+      "sample_value": 28.0,
+      "threshold": 28.5,
+      "operator_taken": "<=",
+      "direction": "left"
+    },
+    {
+      "node_id": 1,
+      "feature": "L7_PROTO",
+      "sample_value": 188.0,
+      "threshold": 2.5,
+      "operator_taken": ">",
+      "direction": "right"
+    },
+    {
+      "node_id": 21,
+      "feature": "NUM_PKTS_UP_TO_128_BYTES",
+      "sample_value": 2.0,
+      "threshold": 3.5,
+      "operator_taken": "<=",
+      "direction": "left"
+    },
+    {
+      "node_id": 22,
+      "feature": "IN_BYTES",
+      "sample_value": 56.0,
+      "threshold": 70.0,
+      "operator_taken": "<=",
+      "direction": "left"
+    },
+    {
+      "node_id": 23,
+      "feature": "L4_DST_PORT",
+      "sample_value": 80.0,
+      "threshold": 109.0,
+      "operator_taken": "<=",
+      "direction": "left"
+    },
+    {
+      "node_id": 24,
+      "feature": "DURATION_IN",
+      "sample_value": 957.0,
+      "threshold": 1456.5,
+      "operator_taken": "<=",
+      "direction": "left"
+    },
+    {
+      "node_id": 25,
+      "feature": "L7_PROTO",
+      "sample_value": 188.0,
+      "threshold": 11.5,
+      "operator_taken": ">",
+      "direction": "right"
+    },
+    {
+      "node_id": 29,
+      "feature": "SRC_TO_DST_AVG_THROUGHPUT",
+      "sample_value": 224000.0,
+      "threshold": 4000.0,
+      "operator_taken": ">",
+      "direction": "right"
+    }
+  ],
+  "class_probabilities": {
+    "Benign": 0.0,
+    "Bot": 0.0,
+    "Brute Force": 0.0,
+    "DDoS": 1.0,
+    "DoS": 0.0,
+    "Reconnaissance": 0.0,
+    "password": 0.0,
+    "scanning": 0.0
+  }
+}

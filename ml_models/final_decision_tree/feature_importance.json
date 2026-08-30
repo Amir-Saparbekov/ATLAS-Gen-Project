@@ -1,0 +1,166 @@
+[
+  {
+    "feature": "TCP_WIN_MAX_IN",
+    "importance": 0.2155448173175392
+  },
+  {
+    "feature": "MAX_IP_PKT_LEN",
+    "importance": 0.14589818221424683
+  },
+  {
+    "feature": "SHORTEST_FLOW_PKT",
+    "importance": 0.12838888711775942
+  },
+  {
+    "feature": "DST_TO_SRC_SECOND_BYTES",
+    "importance": 0.09048047847899193
+  },
+  {
+    "feature": "L7_PROTO",
+    "importance": 0.08485404306949204
+  },
+  {
+    "feature": "TCP_FLAGS",
+    "importance": 0.05792884178624038
+  },
+  {
+    "feature": "NUM_PKTS_UP_TO_128_BYTES",
+    "importance": 0.05719831035986905
+  },
+  {
+    "feature": "L4_DST_PORT",
+    "importance": 0.045852070602552836
+  },
+  {
+    "feature": "L4_SRC_PORT",
+    "importance": 0.03392618027705164
+  },
+  {
+    "feature": "DST_TO_SRC_AVG_THROUGHPUT",
+    "importance": 0.024101313090810185
+  },
+  {
+    "feature": "SERVER_TCP_FLAGS",
+    "importance": 0.021034662505051503
+  },
+  {
+    "feature": "CLIENT_TCP_FLAGS",
+    "importance": 0.02013133438250418
+  },
+  {
+    "feature": "FLOW_DURATION_MILLISECONDS",
+    "importance": 0.018220130377790945
+  },
+  {
+    "feature": "FTP_COMMAND_RET_CODE",
+    "importance": 0.012702338196451744
+  },
+  {
+    "feature": "DURATION_IN",
+    "importance": 0.007884196158952776
+  },
+  {
+    "feature": "TCP_WIN_MAX_OUT",
+    "importance": 0.007627094680203519
+  },
+  {
+    "feature": "OUT_BYTES",
+    "importance": 0.0062118402276140515
+  },
+  {
+    "feature": "SRC_TO_DST_AVG_THROUGHPUT",
+    "importance": 0.005319583023714074
+  },
+  {
+    "feature": "IN_BYTES",
+    "importance": 0.0034379750502776885
+  },
+  {
+    "feature": "LONGEST_FLOW_PKT",
+    "importance": 0.002640654707339969
+  },
+  {
+    "feature": "SRC_TO_DST_SECOND_BYTES",
+    "importance": 0.002274667958540359
+  },
+  {
+    "feature": "NUM_PKTS_128_TO_256_BYTES",
+    "importance": 0.0020215400870271616
+  },
+  {
+    "feature": "DNS_QUERY_TYPE",
+    "importance": 0.0011502324545945453
+  },
+  {
+    "feature": "MIN_TTL",
+    "importance": 0.00111965989472085
+  },
+  {
+    "feature": "DNS_TTL_ANSWER",
+    "importance": 0.0008383942903206958
+  },
+  {
+    "feature": "MIN_IP_PKT_LEN",
+    "importance": 0.0008299158434875657
+  },
+  {
+    "feature": "MAX_TTL",
+    "importance": 0.0007654976228542418
+  },
+  {
+    "feature": "DNS_QUERY_ID",
+    "importance": 0.0007629769260514238
+  },
+  {
+    "feature": "DURATION_OUT",
+    "importance": 0.0002382605734286974
+  },
+  {
+    "feature": "IN_PKTS",
+    "importance": 0.00016580570475562787
+  },
+  {
+    "feature": "OUT_PKTS",
+    "importance": 0.00011391541107709494
+  },
+  {
+    "feature": "PROTOCOL",
+    "importance": 9.99518466669576e-05
+  },
+  {
+    "feature": "NUM_PKTS_256_TO_512_BYTES",
+    "importance": 3.683283920027267e-05
+  },
+  {
+    "feature": "RETRANSMITTED_OUT_PKTS",
+    "importance": 3.164983673695108e-05
+  },
+  {
+    "feature": "ICMP_TYPE",
+    "importance": 3.0175396112203285e-05
+  },
+  {
+    "feature": "RETRANSMITTED_IN_PKTS",
+    "importance": 2.9659311986118704e-05
+  },
+  {
+    "feature": "NUM_PKTS_512_TO_1024_BYTES",
+    "importance": 2.7986690717527366e-05
+  },
+  {
+    "feature": "RETRANSMITTED_IN_BYTES",
+    "importance": 2.573671516147595e-05
+  },
+  {
+    "feature": "RETRANSMITTED_OUT_BYTES",
+    "importance": 2.187281348950777e-05
+  },
+  {
+    "feature": "ICMP_IPV4_TYPE",
+    "importance": 2.1872359780633877e-05
+  },
+  {
+    "feature": "NUM_PKTS_1024_TO_1514_BYTES",
+    "importance": 1.0461798836169023e-05
+  }
+]

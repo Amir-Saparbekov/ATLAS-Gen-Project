@@ -1,0 +1,22 @@
+version: '3.8'
+services:
+  neo4j:
+    image: neo4j:5-community
+    container_name: atlas-neo4j-product
+    ports:
+      - "7474:7474"  # веб-интерфейс
+      - "7687:7687"  # подключение из кода
+    environment:
+      NEO4J_AUTH: ${ATLAS_NEO4J_USER}/${ATLAS_NEO4J_PASSWORD}
+      NEO4J_PLUGINS: '["graph-data-science", "apoc"]'
+    volumes:
+      - neo4j_data:/data
+      - neo4j_logs:/logs
+      - neo4j_import:/var/lib/neo4j/import
+      - neo4j_plugins:/plugins
+
+volumes:
+  neo4j_data:
+  neo4j_logs:
+  neo4j_import:
+  neo4j_plugins:

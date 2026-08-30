@@ -1,0 +1,9 @@
+﻿,Benign,Bot,Brute Force,DDoS,DoS,Reconnaissance,password,scanning
+Benign,99283,0,4,23,56,369,59,206
+Bot,0,28620,0,0,0,0,0,0
+Brute Force,2,0,24438,356,0,0,0,0
+DDoS,23,0,418,99213,263,16,51,16
+DoS,75,0,1,196,99448,138,78,64
+Reconnaissance,336,0,0,21,135,99065,48,395
+password,31,0,0,63,99,39,99726,42
+scanning,200,0,0,12,38,352,46,99352

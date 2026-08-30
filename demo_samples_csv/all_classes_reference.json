@@ -1,0 +1,162 @@
+[
+  {
+    "row_id": "benign_01_rep_01",
+    "expected_class": "Benign"
+  },
+  {
+    "row_id": "benign_01_rep_02",
+    "expected_class": "Benign"
+  },
+  {
+    "row_id": "benign_01_rep_03",
+    "expected_class": "Benign"
+  },
+  {
+    "row_id": "benign_01_rep_04",
+    "expected_class": "Benign"
+  },
+  {
+    "row_id": "benign_01_rep_05",
+    "expected_class": "Benign"
+  },
+  {
+    "row_id": "ddos_01_rep_01",
+    "expected_class": "DDoS"
+  },
+  {
+    "row_id": "ddos_01_rep_02",
+    "expected_class": "DDoS"
+  },
+  {
+    "row_id": "ddos_01_rep_03",
+    "expected_class": "DDoS"
+  },
+  {
+    "row_id": "ddos_01_rep_04",
+    "expected_class": "DDoS"
+  },
+  {
+    "row_id": "ddos_01_rep_05",
+    "expected_class": "DDoS"
+  },
+  {
+    "row_id": "dos_01_rep_01",
+    "expected_class": "DoS"
+  },
+  {
+    "row_id": "dos_01_rep_02",
+    "expected_class": "DoS"
+  },
+  {
+    "row_id": "dos_01_rep_03",
+    "expected_class": "DoS"
+  },
+  {
+    "row_id": "dos_01_rep_04",
+    "expected_class": "DoS"
+  },
+  {
+    "row_id": "dos_01_rep_05",
+    "expected_class": "DoS"
+  },
+  {
+    "row_id": "reconnaissance_01_rep_01",
+    "expected_class": "Reconnaissance"
+  },
+  {
+    "row_id": "reconnaissance_01_rep_02",
+    "expected_class": "Reconnaissance"
+  },
+  {
+    "row_id": "reconnaissance_01_rep_03",
+    "expected_class": "Reconnaissance"
+  },
+  {
+    "row_id": "reconnaissance_01_rep_04",
+    "expected_class": "Reconnaissance"
+  },
+  {
+    "row_id": "reconnaissance_01_rep_05",
+    "expected_class": "Reconnaissance"
+  },
+  {
+    "row_id": "scanning_01_rep_01",
+    "expected_class": "scanning"
+  },
+  {
+    "row_id": "scanning_01_rep_02",
+    "expected_class": "scanning"
+  },
+  {
+    "row_id": "scanning_01_rep_03",
+    "expected_class": "scanning"
+  },
+  {
+    "row_id": "scanning_01_rep_04",
+    "expected_class": "scanning"
+  },
+  {
+    "row_id": "scanning_01_rep_05",
+    "expected_class": "scanning"
+  },
+  {
+    "row_id": "password_01_rep_01",
+    "expected_class": "password"
+  },
+  {
+    "row_id": "password_01_rep_02",
+    "expected_class": "password"
+  },
+  {
+    "row_id": "password_01_rep_03",
+    "expected_class": "password"
+  },
+  {
+    "row_id": "password_01_rep_04",
+    "expected_class": "password"
+  },
+  {
+    "row_id": "password_01_rep_05",
+    "expected_class": "password"
+  },
+  {
+    "row_id": "bruteforce_01_rep_01",
+    "expected_class": "Brute Force"
+  },
+  {
+    "row_id": "bruteforce_01_rep_02",
+    "expected_class": "Brute Force"
+  },
+  {
+    "row_id": "bruteforce_01_rep_03",
+    "expected_class": "Brute Force"
+  },
+  {
+    "row_id": "bruteforce_01_rep_04",
+    "expected_class": "Brute Force"
+  },
+  {
+    "row_id": "bruteforce_01_rep_05",
+    "expected_class": "Brute Force"
+  },
+  {
+    "row_id": "bot_01_rep_01",
+    "expected_class": "Bot"
+  },
+  {
+    "row_id": "bot_01_rep_02",
+    "expected_class": "Bot"
+  },
+  {
+    "row_id": "bot_01_rep_03",
+    "expected_class": "Bot"
+  },
+  {
+    "row_id": "bot_01_rep_04",
+    "expected_class": "Bot"
+  },
+  {
+    "row_id": "bot_01_rep_05",
+    "expected_class": "Bot"
+  }
+]

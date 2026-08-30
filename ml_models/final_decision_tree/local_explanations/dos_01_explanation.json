@@ -1,0 +1,91 @@
+{
+  "sample_id": "dos_01",
+  "expected_class": "DoS",
+  "predicted_class": "DoS",
+  "prediction_probability": 1.0,
+  "leaf_id": 42082,
+  "used_features_in_path": [
+    "MAX_IP_PKT_LEN",
+    "SHORTEST_FLOW_PKT",
+    "L4_SRC_PORT",
+    "DURATION_IN",
+    "IN_BYTES",
+    "FLOW_DURATION_MILLISECONDS"
+  ],
+  "decision_rules": [
+    {
+      "node_id": 0,
+      "feature": "MAX_IP_PKT_LEN",
+      "sample_value": 140.0,
+      "threshold": 28.5,
+      "operator_taken": ">",
+      "direction": "right"
+    },
+    {
+      "node_id": 1094,
+      "feature": "SHORTEST_FLOW_PKT",
+      "sample_value": 140.0,
+      "threshold": 139.5,
+      "operator_taken": ">",
+      "direction": "right"
+    },
+    {
+      "node_id": 37682,
+      "feature": "MAX_IP_PKT_LEN",
+      "sample_value": 140.0,
+      "threshold": 140.5,
+      "operator_taken": "<=",
+      "direction": "left"
+    },
+    {
+      "node_id": 37683,
+      "feature": "L4_SRC_PORT",
+      "sample_value": 63309.0,
+      "threshold": 32767.5,
+      "operator_taken": ">",
+      "direction": "right"
+    },
+    {
+      "node_id": 39001,
+      "feature": "DURATION_IN",
+      "sample_value": 1141.0,
+      "threshold": 949.5,
+      "operator_taken": ">",
+      "direction": "right"
+    },
+    {
+      "node_id": 39723,
+      "feature": "IN_BYTES",
+      "sample_value": 420.0,
+      "threshold": 350.0,
+      "operator_taken": ">",
+      "direction": "right"
+    },
+    {
+      "node_id": 41763,
+      "feature": "DURATION_IN",
+      "sample_value": 1141.0,
+      "threshold": 1846.0,
+      "operator_taken": "<=",
+      "direction": "left"
+    },
+    {
+      "node_id": 41764,
+      "feature": "FLOW_DURATION_MILLISECONDS",
+      "sample_value": 4293826.0,
+      "threshold": 4293653.0,
+      "operator_taken": ">",
+      "direction": "right"
+    }
+  ],
+  "class_probabilities": {
+    "Benign": 0.0,
+    "Bot": 0.0,
+    "Brute Force": 0.0,
+    "DDoS": 0.0,
+    "DoS": 1.0,
+    "Reconnaissance": 0.0,
+    "password": 0.0,
+    "scanning": 0.0
+  }
+}
