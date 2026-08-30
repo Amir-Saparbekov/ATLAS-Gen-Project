@@ -84,20 +84,6 @@ Telegram notifications are optional and should be disabled unless local environm
 
 PCAP/live capture may contain sensitive traffic metadata or payload-derived evidence. Keep `runtime_data/`, `tmp/`, captures, exports, databases, logs, and generated reports out of Git. Review all demo samples before sharing.
 
-## GitHub Hygiene
-
-Users must create local `.env` from `.env.template`. Do not commit:
-
-- `.env`
-- `runtime_data/`
-- `tmp/`
-- `data/`
-- `artifacts/`
-- `venv/`
-- `*.db`, `*.sqlite*`, `*.log`, `*.pcap*`, `*.exe`, `*.zip`, `*.bak*`
-- build artifacts
-
-Run a forbidden-file scan and secret scan before any public push.
 
 ## License
 
